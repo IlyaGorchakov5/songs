@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-single
+build-single
+coverage
+dogfood-output
+vocal-cue.html
+*.tsbuildinfo
+*.jpg
+.DS_Store
+.claude/settings.local.json
